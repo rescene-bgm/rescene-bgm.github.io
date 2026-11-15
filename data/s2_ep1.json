@@ -1,6 +1,6 @@
 [
   {
-    "t": "00:11",
+    "t": "00:10",
     "desc": "제나 등장",
     "artist": "이병우",
     "title": "프롤로그-먼길",
@@ -36,6 +36,15 @@
     "url": "https://www.youtube.com/watch?v=l8LDGOTzVKY"
   },
   {
+    "t": "02:08",
+    "desc": "이제 출발한다",
+    "artist": "Di'LL",
+    "title": "Subtitle",
+    "extra": "캐릭캐릭 체인지 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=mAhXjRVJTCQ"
+  },
+  {
     "t": "02:15",
     "desc": "말 못하는 제나",
     "artist": "조영욱",
@@ -46,7 +55,7 @@
   },
   {
     "t": "03:02",
-    "desc": "꿀잠 자고 깨어나는 원이와 제나",
+    "desc": "쪽잠 자고 깨어나는 원이와 제나",
     "artist": "이준오",
     "title": "오구는 위로가 돼",
     "extra": "리틀 포레스트 ost",
@@ -54,7 +63,16 @@
     "url": "https://www.youtube.com/watch?v=yzIXMCX-aO8"
   },
   {
-    "t": "04:16",
+    "t": "03:35",
+    "desc": "제나 김밥집에서 갑자기 울었던 썰",
+    "artist": "이준오",
+    "title": "사는 게 힘들지",
+    "extra": "리틀 포레스트 ost",
+    "start": "0:22",
+    "url": "https://www.youtube.com/watch?v=xc2TBJlrR1I"
+  },
+  {
+    "t": "04:15",
     "desc": "제나의 극복 훈련 썰",
     "artist": "Howard Harper-Barnes",
     "title": "Pizzicato Dance",
@@ -63,7 +81,7 @@
     "url": "https://www.youtube.com/watch?v=KG8WF7dq5gY"
   },
   {
-    "t": "04:57",
+    "t": "04:56",
     "desc": "제나의 첫 ppl",
     "artist": "조영욱",
     "title": "우리끼리",
@@ -72,7 +90,7 @@
     "url": "https://www.youtube.com/watch?v=ka1N8jgBDAM"
   },
   {
-    "t": "05:10",
+    "t": "05:09",
     "desc": "텀이 왜 이렇게 긴 거야?",
     "artist": "조영욱",
     "title": "1982년",
@@ -90,7 +108,7 @@
     "url": "https://www.youtube.com/watch?v=Vn9pI-KTkQA"
   },
   {
-    "t": "05:47",
+    "t": "05:46",
     "desc": "음료 섞기",
     "artist": "조영욱",
     "title": "우리끼리",
@@ -126,7 +144,16 @@
     "url": "https://www.youtube.com/watch?v=V5hB4hBKngg"
   },
   {
-    "t": "08:13",
+    "t": "07:49",
+    "desc": "스트레스성 폭식이 원인",
+    "artist": "이준오",
+    "title": "사는 게 힘들지",
+    "extra": "리틀 포레스트 ost",
+    "start": "0:22",
+    "url": "https://www.youtube.com/watch?v=xc2TBJlrR1I"
+  },
+  {
+    "t": "08:12",
     "desc": "창밖을 보며 회상에 잠긴 제나",
     "artist": "Emile Mosseri",
     "title": "Jacob and the Stone",
@@ -135,7 +162,7 @@
     "url": "https://www.youtube.com/watch?v=mbm3Llu2114"
   },
   {
-    "t": "09:40",
+    "t": "09:39",
     "desc": "들어오거라!",
     "artist": "이윤정",
     "title": "메인 테마",
@@ -171,6 +198,15 @@
     "url": "https://www.youtube.com/watch?v=6eR6N3zilNg"
   },
   {
+    "t": "13:04",
+    "desc": "종부님의 음식 소개",
+    "artist": "이준오",
+    "title": "겨울의 배추 된장국",
+    "extra": "리틀 포레스트 ost",
+    "start": "0:09",
+    "url": "https://www.youtube.com/watch?v=Zv0uvHfCGhw"
+  },
+  {
     "t": "14:11",
     "desc": "편식하면 굶겨야 돼요!!",
     "artist": "Belladonna Strings",
@@ -182,7 +218,7 @@
   {
     "t": "14:31",
     "desc": "공주님 배고파요~",
-    "artist": "남혜승, 박상희",
+    "artist": "남혜승 · 박상희",
     "title": "미스터 션샤인",
     "extra": "미스터 션샤인 ost",
     "start": "3:20",
@@ -217,12 +253,21 @@
   },
   {
     "t": "16:04",
-    "desc": "젓가락질 고자질",
+    "desc": "저기가 더 화기애애해 보이는데요?",
     "artist": "김수한",
     "title": "길이 어데요 (형제의 길)",
     "extra": "역적:백성을 훔친 도적 ost",
-    "start": "",
+    "start": "0:09",
     "url": "https://www.youtube.com/watch?v=0D0LwrW5ZAY"
+  },
+  {
+    "t": "16:11",
+    "desc": "거기~! 젓가락질이 왜 그러십니까? - 아 진짜 젓가락질을 못 하네~",
+    "artist": "임세현",
+    "title": "재상평여수 (財上平如水) 인중직사형 (人中直似衡)",
+    "extra": "상도 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=snkMhXXff6w"
   },
   {
     "t": "16:33",
@@ -230,17 +275,35 @@
     "artist": "이지용",
     "title": "춘삼이가 간다!",
     "extra": "암행어사: 조선비밀수사단 ost",
-    "start": "",
+    "start": "0:03",
     "url": "https://www.youtube.com/watch?v=OWj3tKGXpOw"
+  },
+  {
+    "t": "17:09",
+    "desc": "공주님보다 제가 좀 더 예쁘죠? - 그런 거는 말 못 해",
+    "artist": "Hill",
+    "title": "Prowler",
+    "extra": "",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=QXbf1M5cFyw"
   },
   {
     "t": "17:32",
     "desc": "시녀의 반란",
-    "artist": "이지용, 최재우",
+    "artist": "이지용 · 최재우",
     "title": "New wave (DRAMA TITLE)",
     "extra": "암행어사: 조선비밀수사단 ost",
     "start": "",
     "url": "https://www.youtube.com/watch?v=1zy1puS1xyo"
+  },
+  {
+    "t": "18:15",
+    "desc": "시녀 혼내는 종부님",
+    "artist": "Fredrik Ekström",
+    "title": "Turbulent Build Up 01",
+    "extra": "곡 사용 영상",
+    "start": "4:42",
+    "url": "https://www.youtube.com/watch?v=IYjBOutqO6U"
   },
   {
     "t": "18:37",
@@ -270,12 +333,21 @@
     "url": "https://www.youtube.com/watch?v=KrZHPOeOxQQ"
   },
   {
-    "t": "20:37",
+    "t": "20:29",
+    "desc": "이게 어디죠? - 여기가 저희 선조 분들이십니다",
+    "artist": "남혜승  · 박상희",
+    "title": "애신과 함안댁",
+    "extra": "미스터 션샤인 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=F5FA8YWOICQ"
+  },
+  {
+    "t": "20:36",
     "desc": "선조 왕릉을 찾은 신라공주",
     "artist": "Eric Rigler",
     "title": "연밥",
     "extra": "대장금 ost",
-    "start": "",
+    "start": "0:04",
     "url": "https://www.youtube.com/watch?v=BIUdjunHFcs"
   },
   {
@@ -284,13 +356,13 @@
     "artist": "김보경",
     "title": "산염불 (서도민요)",
     "extra": "",
-    "start": "1:23",
+    "start": "1:44",
     "url": "https://www.youtube.com/watch?v=qyUWSWYLy2w"
   },
   {
     "t": "21:18",
     "desc": "공주묘 도착",
-    "artist": "최철호, 김종천",
+    "artist": "최철호 · 김종천",
     "title": "추노",
     "extra": "추노 ost",
     "start": "1:06",
@@ -302,20 +374,20 @@
     "artist": "Victor Lundberg",
     "title": "The Call of the Wild",
     "extra": "",
-    "start": "",
+    "start": "0:03",
     "url": "https://www.youtube.com/watch?v=_bykN6hB3Q8"
   },
   {
     "t": "22:09",
     "desc": "공주에 대한 묵념",
-    "artist": "Alessandro Safina",
-    "title": "하망연",
+    "artist": "임세현",
+    "title": "하망연(何茫然) (Inst.)",
     "extra": "대장금 ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=YrAUxK2SISU"
+    "url": "https://www.youtube.com/watch?v=ZB1IUYNUWLY"
   },
   {
-    "t": "22:30",
+    "t": "22:29",
     "desc": "공주 옆에 순장된 시녀",
     "artist": "신민섭",
     "title": "Death of Mother",
@@ -342,12 +414,12 @@
     "url": "https://www.youtube.com/watch?v=WONXjhA7yoM"
   },
   {
-    "t": "24:50",
+    "t": "24:46",
     "desc": "백제자객의 습격",
     "artist": "Jon Björk",
     "title": "When Tomorrow Comes",
     "extra": "",
-    "start": "",
+    "start": "0:17",
     "url": "https://www.youtube.com/watch?v=rJIEHkUIksY"
   },
   {

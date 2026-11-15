@@ -24,7 +24,8 @@
     "title": "The Beast",
     "extra": "Sicario ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=k4zh8RwhjZ0"
+    "url": "https://www.youtube.com/watch?v=X9taBhAT0XI",
+    "prev": "https://www.youtube.com/watch?v=k4zh8RwhjZ0"
   },
   {
     "t": "01:13",
@@ -55,7 +56,7 @@
   },
   {
     "t": "03:19",
-    "desc": "긍정의 힘 - 비 와서 더 재밌는 법이야",
+    "desc": "긍정의 힘! 비 와서 더 재밌는 법이야!",
     "artist": "Cliff Richard",
     "title": "Devil Woman",
     "extra": "",
@@ -73,12 +74,13 @@
   },
   {
     "t": "03:42",
-    "desc": "광고 소구점이어서 팝콘을 먹었습니다",
+    "desc": "광고의 소구점이어서요",
     "artist": "Jóhann Jóhannsson",
     "title": "The Beast",
     "extra": "Sicario ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=k4zh8RwhjZ0"
+    "url": "https://www.youtube.com/watch?v=X9taBhAT0XI",
+    "prev": "https://www.youtube.com/watch?v=k4zh8RwhjZ0"
   },
   {
     "t": "03:52",
@@ -177,7 +179,8 @@
     "title": "Jump Up, Super Star!",
     "extra": "Super Mario Odyssey ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=AmHWIdmQzrQ"
+    "url": "https://www.youtube.com/watch?v=Pj_IqEMGJZ4",
+    "prev": "https://www.youtube.com/watch?v=AmHWIdmQzrQ"
   },
   {
     "t": "09:12",
@@ -218,11 +221,11 @@
   {
     "t": "11:01",
     "desc": "바이오하자드 도착",
-    "artist": "Colin Stetson",
-    "title": "Funeral",
-    "extra": "Hereditary / 유전 ost",
+    "artist": "Stefan Ekström",
+    "title": "Bad Vibrations",
+    "extra": "",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=-WeMUnHsRpk"
+    "url": "https://www.youtube.com/watch?v=WlOa9nyIooQ"
   },
   {
     "t": "12:05",
@@ -235,7 +238,7 @@
   },
   {
     "t": "13:21",
-    "desc": "멤버들의 바이오하자드 소감",
+    "desc": "초토화된 멤버들",
     "artist": "Walt Adams",
     "title": "Dust Bowl",
     "extra": "",
@@ -352,7 +355,7 @@
   },
   {
     "t": "20:49",
-    "desc": "이 정도가 딱 좋았요",
+    "desc": "이 정도가 딱 좋았어요",
     "artist": "William Kidd",
     "title": "The Call to Adventure",
     "extra": "Universal Islands of Adventure ost",

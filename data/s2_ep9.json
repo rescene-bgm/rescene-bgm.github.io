@@ -460,7 +460,7 @@
   },
   {
     "t": "21:00",
-    "desc": "메이는 누가 감독? - 감독은 다 같이 하자",
+    "desc": "(리브) 메이는 누가 감독? - (원이) 감독은 다 같이 하자",
     "artist": "Stationary Sign",
     "title": "Goofing Around",
     "extra": "",
@@ -469,34 +469,37 @@
   },
   {
     "t": "21:16",
-    "desc": "메이 촬영, 안원잘부 발자취 회고",
+    "desc": "메이 촬영, 멤버들의 안원잘부 발자취 회고",
     "artist": "Alexandre Desplat",
     "title": "The Beach",
     "extra": "Little Women / 작은 아씨들 ost",
     "start": "0:09",
-    "url": "https://www.youtube.com/watch?v=9obPSg81o2g"
+    "url": "https://www.youtube.com/watch?v=TgGTYsfOyPQ",
+    "prev": "https://www.youtube.com/watch?v=9obPSg81o2g"
   },
   {
     "t": "23:49",
-    "desc": "근데 저는 이게 리센느의 시작이다 싶기는 했어요",
+    "desc": "(미나미) 근데 저는 이게 리센느의 시작이다 싶기는 했어요",
     "artist": "Alexandre Desplat",
     "title": "Amy",
     "extra": "Little Women / 작은 아씨들 ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=YPYWvglRJTc"
+    "url": "https://www.youtube.com/watch?v=KG3femlAJZ8",
+    "prev": "https://www.youtube.com/watch?v=YPYWvglRJTc"
   },
   {
     "t": "25:09",
-    "desc": "사투리 편은 크게 기대 안 했는데 많이 봐주셔서 오 대박이다 했어요",
+    "desc": "(원이) 사투리 편은 크게 기대 안 했는데 많이 봐주셔서 오 대박이다 했어요",
     "artist": "Alexandre Desplat",
     "title": "Christmas Morning",
     "extra": "Little Women / 작은 아씨들 ost",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=M_z5Chk7f9M"
+    "url": "https://www.youtube.com/watch?v=AA1SPiYAoYI",
+    "prev": "https://www.youtube.com/watch?v=M_z5Chk7f9M"
   },
   {
     "t": "26:13",
-    "desc": "드디어 6월에 채널의 고점을 뚫어버립니다!",
+    "desc": "(PD) 드디어 6월에 채널의 고점을 뚫어버립니다!",
     "artist": "Isobel Waller-Bridge & David Schweitzer",
     "title": "Poor Miss Taylor",
     "extra": "EMMA. ost",
@@ -514,7 +517,7 @@
   },
   {
     "t": "27:45",
-    "desc": "갸루 어필과 함께 나의 진짜 모습을 더 보여주고 싶은 것도 있었어요",
+    "desc": "(미나미) 갸루 어필과 함께 나의 진짜 모습을 더 보여주고 싶은 것도 있었어요",
     "artist": "Joe Hisaishi",
     "title": "Path of the Wind",
     "extra": "이웃집 토토로 ost",
@@ -523,7 +526,7 @@
   },
   {
     "t": "29:26",
-    "desc": "진짜 꿈 같아요 지금도 - 짧은 시간에 너무 많은 변화가 생겨서 오히려 실감이 안 나요",
+    "desc": "(원이) 진짜 꿈 같아요 지금도 - (리브) 짧은 시간에 너무 많은 변화가 생겨서 오히려 실감이 안 나요",
     "artist": "Resonant Circuits",
     "title": "Inner Calm",
     "extra": "",
@@ -532,16 +535,17 @@
   },
   {
     "t": "30:21",
-    "desc": "지금 주변에서 도와주시는 분들이 안 떠났으면 좋겠어요",
+    "desc": "(미나미) 지금 주변에서 도와주시는 분들이 안 떠났으면 좋겠어요",
     "artist": "Alexandre Desplat",
     "title": "Father Comes Home",
     "extra": "Little Women / 작은 아씨들 ost",
     "start": "1:51",
-    "url": "https://www.youtube.com/watch?v=ytRN2NKdopM"
+    "url": "https://www.youtube.com/watch?v=6sDRgEjFdcA",
+    "prev": "https://www.youtube.com/watch?v=ytRN2NKdopM"
   },
   {
     "t": "31:18",
-    "desc": "저 내년에는 성인이에요~",
+    "desc": "(제나) 저 내년에는 성인이에요~",
     "artist": "Isobel Waller-Bridge & David Schweitzer",
     "title": "Emma and Mr. Knightley (A Kiss Before They Wed)",
     "extra": "EMMA. ost",
@@ -550,12 +554,13 @@
   },
   {
     "t": "31:50",
-    "desc": "12월에 멤버들이랑 올해와 앞으로의 미래에 대해서 얘기를 해보고 싶어요",
+    "desc": "(리브) 멤버들과 올해와 미래에 대해서 얘기를 해보고 싶어요",
     "artist": "Alexandre Desplat",
     "title": "Christmas Morning",
     "extra": "Little Women / 작은 아씨들 ost",
     "start": "0:14",
-    "url": "https://www.youtube.com/watch?v=M_z5Chk7f9M"
+    "url": "https://www.youtube.com/watch?v=AA1SPiYAoYI",
+    "prev": "https://www.youtube.com/watch?v=M_z5Chk7f9M"
   },
   {
     "t": "32:52",

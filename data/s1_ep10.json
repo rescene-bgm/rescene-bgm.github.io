@@ -37,11 +37,11 @@
   },
   {
     "t": "01:34",
-    "desc": "선크림 소개 (0:07 -)",
+    "desc": "선크림 소개",
     "artist": "Yoko Kanno",
     "title": "Fushigi na Junintachi (신기한 주민들)",
     "extra": "바닷마을 다이어리 ost",
-    "start": "",
+    "start": "0:07",
     "url": "https://www.youtube.com/watch?v=vFu827O6BQo"
   },
   {
@@ -271,7 +271,7 @@
   },
   {
     "t": "16:26",
-    "desc": "원이의 라르고풍 교가 지휘 (원곡 105 BPM ➔ 원이 지휘 67 BPM)",
+    "desc": "원이의 (너무 늘어진) 교가 지휘",
     "artist": "",
     "title": "千葉日本大学第一中学校・高等学校 校歌 (치바 니혼대학 제일중학교·고등학교 교가)",
     "extra": "",
@@ -316,7 +316,7 @@
   },
   {
     "t": "19:52",
-    "desc": "절친 미아노 소개",
+    "desc": "절친 미아노 등장",
     "artist": "Shunji Iwai",
     "title": "Rondo (輪舞)",
     "extra": "하나와 앨리스 ost",

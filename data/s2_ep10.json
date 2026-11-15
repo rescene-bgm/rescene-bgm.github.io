@@ -64,7 +64,7 @@
   },
   {
     "t": "01:53",
-    "desc": "갸루의 아티튜도! - 아치츄도?",
+    "desc": "갸루의 아티튜도! - 아치츄도?!",
     "artist": "Yoko Kanno",
     "title": "Sweet Home Ryugasaki",
     "extra": "불량공주 모모코 ost",
@@ -73,7 +73,7 @@
   },
   {
     "t": "02:06",
-    "desc": "미나미의 희미한 기억: 다리를 꼭 이렇게 해야 돼요?",
+    "desc": "미나미의 희미한 기억: (원이) 다리를 꼭 이렇게 해야 돼요?",
     "artist": "Michael Suby",
     "title": "Main Theme",
     "extra": "The Butterfly Effect / 나비효과 ost",
@@ -267,7 +267,8 @@
     "title": "The Border",
     "extra": "Sicario ost",
     "start": "00:28",
-    "url": "https://www.youtube.com/watch?v=D6uwPL3oXeI"
+    "url": "https://www.youtube.com/watch?v=iQmaPUsjTzo",
+    "prev": "https://www.youtube.com/watch?v=D6uwPL3oXeI"
   },
   {
     "t": "10:17",
@@ -276,7 +277,8 @@
     "title": "Penelope",
     "extra": "The Odyssey / 오디세이 ost",
     "start": "1:27",
-    "url": "https://www.youtube.com/watch?v=kJAWavLB6C0"
+    "url": "https://www.youtube.com/watch?v=JrfiGt4VLbY",
+    "prev": "https://www.youtube.com/watch?v=kJAWavLB6C0"
   },
   {
     "t": "10:21",
@@ -285,7 +287,8 @@
     "title": "Penelope",
     "extra": "The Odyssey / 오디세이 ost",
     "start": "2:01",
-    "url": "https://www.youtube.com/watch?v=kJAWavLB6C0"
+    "url": "https://www.youtube.com/watch?v=JrfiGt4VLbY",
+    "prev": "https://www.youtube.com/watch?v=kJAWavLB6C0"
   },
   {
     "t": "11:24",
@@ -408,10 +411,10 @@
     "t": "15:00",
     "desc": "성수는 올 때마다 사람이 많은 것 같아요",
     "artist": "Leimoti",
-    "title": "The Weatherman's Affair",
+    "title": "They Can Try",
     "extra": "",
     "start": "",
-    "url": "https://www.youtube.com/watch?v=_7Pk2XXP5K4"
+    "url": "https://www.youtube.com/watch?v=kOwZLGdyVvc"
   },
   {
     "t": "15:23",
