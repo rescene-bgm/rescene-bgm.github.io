@@ -23,7 +23,7 @@
     "artist": "Shunji Iwai",
     "title": "Rondo (輪舞)",
     "extra": "하나와 앨리스 ost",
-    "start": "0:09",
+    "start": "0:14",
     "url": "https://www.youtube.com/watch?v=40tj4VnL27Q"
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://www.youtube.com/watch?v=Yw5u2p7KpVQ"
   },
   {
-    "t": "05:27",
+    "t": "05:26",
     "desc": "교복 입고 돌아다니면 안돼!",
     "artist": "Shunji Iwai",
     "title": "Hana & Alice / Sakura",
@@ -149,7 +149,7 @@
     "artist": "Yoko Kanno",
     "title": "Umimachi diary (바닷마을 다이어리)",
     "extra": "바닷마을 다이어리 ost",
-    "start": "",
+    "start": "0:04",
     "url": "https://www.youtube.com/watch?v=nbeNDkPjvsI"
   },
   {
@@ -225,6 +225,15 @@
     "url": "https://www.youtube.com/watch?v=tgyKzGGCz1A"
   },
   {
+    "t": "12:59",
+    "desc": "제가 모르는 미나미의 하자가 있는 것 같아",
+    "artist": "Shunji Iwai",
+    "title": "Hana & Alice / Sakura",
+    "extra": "하나와 앨리스 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=Yw5u2p7KpVQ"
+  },
+  {
     "t": "13:21",
     "desc": "관악부 학생들의 환영",
     "artist": "Shunji Iwai",
@@ -279,7 +288,7 @@
     "url": "https://www.youtube.com/watch?v=yw3RwDUGZQA"
   },
   {
-    "t": "17:11",
+    "t": "17:10",
     "desc": "관악부에 인사",
     "artist": "Yoko Kanno",
     "title": "Sazanami Tsushin (잔물결 통신)",
@@ -293,7 +302,7 @@
     "artist": "Leimoti",
     "title": "A Good Way",
     "extra": "",
-    "start": "",
+    "start": "0:10",
     "url": "https://www.youtube.com/watch?v=bSnOVq2LWnI"
   },
   {
@@ -306,6 +315,15 @@
     "url": "https://www.youtube.com/watch?v=o1sUaVJUeB0"
   },
   {
+    "t": "18:34",
+    "desc": "미나미가 다니던 교실 도착",
+    "artist": "Shunji Iwai",
+    "title": "Hana & Alice / Sakura",
+    "extra": "하나와 앨리스 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=Yw5u2p7KpVQ"
+  },
+  {
     "t": "18:52",
     "desc": "중학교 센세와 재회",
     "artist": "Yoko Kanno",
@@ -315,12 +333,21 @@
     "url": "https://www.youtube.com/watch?v=7fnGcjrb4Vw"
   },
   {
+    "t": "18:58",
+    "desc": "제 중학교 2~3학년 담임 선생님이세요",
+    "artist": "Yoko Kanno",
+    "title": "Watashi no Heya (내 방)",
+    "extra": "바닷마을 다이어리 ost",
+    "start": "",
+    "url": "https://www.youtube.com/watch?v=GaAam5pxohU"
+  },
+  {
     "t": "19:52",
     "desc": "절친 미아노 등장",
     "artist": "Shunji Iwai",
     "title": "Rondo (輪舞)",
     "extra": "하나와 앨리스 ost",
-    "start": "0:12",
+    "start": "0:21",
     "url": "https://www.youtube.com/watch?v=40tj4VnL27Q"
   },
   {
