@@ -32,7 +32,7 @@
     "artist": "Ludvig Moulin",
     "title": "Greedy Personality",
     "extra": "",
-    "start": "2:32",
+    "start": "",
     "url": "https://www.youtube.com/watch?v=HbcjSda8-kM"
   },
   {
@@ -164,7 +164,7 @@
   {
     "t": "14:06",
     "desc": "어? 제나다!! - 들으셨어요?",
-    "artist": "혁오, Sunset Rollercoaster",
+    "artist": "혁오 · Sunset Rollercoaster",
     "title": "Antenna",
     "extra": "",
     "start": "",
@@ -173,7 +173,7 @@
   {
     "t": "16:30",
     "desc": "지금 뒤에 한번 보실래요?",
-    "artist": "혁오, Sunset Rollercoaster",
+    "artist": "혁오 · Sunset Rollercoaster",
     "title": "Let There Be Light Again",
     "extra": "",
     "start": "",
@@ -196,6 +196,15 @@
     "extra": "",
     "start": "",
     "url": "https://www.youtube.com/watch?v=tAmNg-Ee6G4"
+  },
+  {
+    "t": "19:56",
+    "desc": "나 못 한다니깐! 나 못 한다고~!",
+    "artist": "ILLIT",
+    "title": "It's Me",
+    "extra": "",
+    "start": "0:19",
+    "url": "https://www.youtube.com/watch?v=bMhDJ0S0OBA"
   },
   {
     "t": "20:16",

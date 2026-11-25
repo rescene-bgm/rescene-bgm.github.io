@@ -117,12 +117,12 @@
     "url": "https://www.youtube.com/watch?v=YX-VvNh4faY"
   },
   {
-    "t": "09:37",
+    "t": "09:40",
     "desc": "서예센세 등장",
     "artist": "박정현",
     "title": "Curse of Girl",
     "extra": "방법 ost",
-    "start": "",
+    "start": "0:03",
     "url": "https://www.youtube.com/watch?v=2xOxfg3sUfU"
   },
   {
@@ -144,7 +144,7 @@
     "url": "https://www.youtube.com/watch?v=rQfQEsmBVqk"
   },
   {
-    "t": "10:56",
+    "t": "10:55",
     "desc": "춋토 코와이~ 다이죠부...?",
     "artist": "Shiro Sato",
     "title": "The Closet - Stagnant Air",
@@ -158,7 +158,7 @@
     "artist": "Isaku Kageyama",
     "title": "Swift Wind",
     "extra": "",
-    "start": "",
+    "start": "0:11",
     "url": "https://www.youtube.com/watch?v=X5TeqQULVYs"
   },
   {
@@ -180,12 +180,21 @@
     "url": "https://www.youtube.com/watch?v=vzO56_xJYKw"
   },
   {
-    "t": "13:41",
+    "t": "13:10",
+    "desc": "원이에게 붓 골라 주시는 센세",
+    "artist": "Isaku Kageyama",
+    "title": "Swift Wind",
+    "extra": "",
+    "start": "0:36",
+    "url": "https://www.youtube.com/watch?v=X5TeqQULVYs"
+  },
+  {
+    "t": "13:51",
     "desc": "원이의 손 감각 익히기",
     "artist": "Isaku Kageyama",
     "title": "Immovable Mountain",
     "extra": "",
-    "start": "",
+    "start": "0:14",
     "url": "https://www.youtube.com/watch?v=rQfQEsmBVqk"
   },
   {
@@ -216,6 +225,15 @@
     "url": "https://www.youtube.com/watch?v=Dngc6KH9v3w"
   },
   {
+    "t": "19:00",
+    "desc": "뭐 가끔은 아무 생각 없이 하는 게 중요하기도 하죠. 부럽네요...",
+    "artist": "Marihiko Hara",
+    "title": "Two of the Finest",
+    "extra": "국보 ost",
+    "start": "0:55",
+    "url": "https://www.youtube.com/watch?v=Dngc6KH9v3w"
+  },
+  {
     "t": "19:34",
     "desc": "집으로 복귀",
     "artist": "이병우",
@@ -230,8 +248,17 @@
     "artist": "Ian Post",
     "title": "Taiyō (Sun)",
     "extra": "",
-    "start": "",
+    "start": "0:33",
     "url": "https://www.youtube.com/watch?v=RrPQ1SzHcXQ"
+  },
+  {
+    "t": "21:08",
+    "desc": "어릴 때 이렇게 먹으면 밥을 못 먹게 했어 엄마가",
+    "artist": "Blazznet Productions",
+    "title": "Velvet Glove Intrigue (Logo 01)",
+    "extra": "",
+    "start": "0:12",
+    "url": "https://www.youtube.com/watch?v=1UQKDKa6wh0"
   },
   {
     "t": "23:44",
@@ -239,11 +266,11 @@
     "artist": "Megan Wofford",
     "title": "Twinkle",
     "extra": "",
-    "start": "1:14",
+    "start": "1:19",
     "url": "https://www.youtube.com/watch?v=RnAnRQFRhCA"
   },
   {
-    "t": "25:23",
+    "t": "25:22",
     "desc": "춤추는 친구 썰",
     "artist": "Anna Landström",
     "title": "For All I Know (Instrumental Version)",
