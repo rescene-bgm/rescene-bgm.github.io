@@ -560,12 +560,14 @@ const pend={m:0,b:0},wm={m:false,b:false},seen={m:0,b:0},want={m:false,b:false};
 function fin(w){pend[w]=0;const p=PL(w);if(p&&p.unMute&&!wm[w])p.unMute()}
 function hold(w,ms){const x=pend[w]=Date.now()+ms;setTimeout(()=>{if(pend[w]==x)fin(w)},ms+30)}
 // 위 영상: 해당 시간의 장면이 보이도록 로드하되, 재생이 시작되는 순간 바로 멈춘다(무음 처리로 소리 새어나옴 방지)
+// 터치 기기는 재생하지 않고 불러만 둔다(재생 시작 때 붙는 광고를 줄이려고). 화면에는 장면 대신 영상 썸네일이 보이고, 재생하면 그 장면부터
 function jump(p,w,id,t){if(!p||!p.loadVideoById)return false;
  // 같은 영상이 이미 일시정지 상태면 다시 불러오지 않고 위치만 옮긴다(새로 불러올 때마다 광고가 붙을 수 있어서)
  if(p.getPlayerState&&p.getPlayerState()==2&&p.getVideoData&&(p.getVideoData()||{}).video_id==id){p.seekTo(t,true);return true}
  // 같은 영상을 불러오는 중(상태 1·3, 멈추기 판정이 살아 있음)에 ▶를 또 누르면 다시 불러오지 않고 위치만 옮긴다.
  // 무음을 다시 걸고 멈추기 판정은 새로 불러올 때처럼 처음부터(그 뒤 재생 신호가 오면 st()가 멈춘다)
  if(pend[w]&&Date.now()<pend[w]&&p.getPlayerState&&[1,3].includes(p.getPlayerState())&&p.getVideoData&&(p.getVideoData()||{}).video_id==id){if(!wm[w]&&p.mute)p.mute();seen[w]=0;want[w]=false;hold(w,8000);p.seekTo(t,true);return true}
+ if(CO.matches&&p.cueVideoById){if(pend[w])fin(w);p.cueVideoById({videoId:id,startSeconds:t});return true}
  if(!pend[w])wm[w]=p.isMuted?p.isMuted():false;if(!wm[w]&&p.mute)p.mute();seen[w]=0;want[w]=false;hold(w,8000);p.loadVideoById({videoId:id,startSeconds:t});return true}
 const ERR={2:'영상 주소가 올바르지 않습니다.',5:'플레이어 오류입니다.',100:'영상이 삭제되었거나 비공개입니다.',101:'영상 소유자가 외부 사이트 재생을 허용하지 않았습니다.',150:'영상 소유자가 외부 사이트 재생을 허용하지 않았습니다.',153:'플레이어 설정 오류입니다. 파일을 직접 열었거나 Referer가 차단된 환경일 수 있습니다.'};
 const clr=id=>{const e=document.getElementById(id);e&&e.parentElement.querySelectorAll('.ov').forEach(x=>x.remove())};
@@ -764,7 +766,7 @@ const ACT=[
  ['qn',1,d=>qStep(+d.qn,true)],
  ['qm',1,d=>qMode(d.qm)],
  ['dx',0,(d,t)=>dxTap(t)],
- ['p',1,(d,t)=>{const sid=t.closest('.card')?.id;play(d.p,sid,false,!sid)}],
+ ['p',1,(d,t)=>{const sid=t.closest('.card')?.id;if(sid&&MQ.matches&&document.body.classList.contains('ex'))mt('x');play(d.p,sid,false,!sid)}],
  ['a',1,d=>add(d.a)],
  ['e',1,d=>{pick(E.find(x=>x.id==d.e));if(MQ.matches)mt('tl',endSearch());else if(TQ.matches&&LO){LO=false;nav()}}],
  ['s',1,d=>{const c=SID.get(d.s),fromSr=MQ.matches&&document.body.dataset.mt=='sr';if(fromSr){document.body.classList.remove('bv');document.body.classList.add('mv');$('#q').blur();sz()}else if(MQ.matches&&document.body.classList.contains('ex'))mt('x');
